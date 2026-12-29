@@ -1,7 +1,7 @@
 <h1 align="center">👋 I'm Reset </h1>
 
 <h3 align="center">
-  Full-stack .NET developer building desktop, mobile, and web applications.
+  Full-stack .NET developer building web and mobile apps.
 </h3>
 
 ---
